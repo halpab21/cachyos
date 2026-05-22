@@ -1,0 +1,52 @@
+2026-05-18 22:10:11.257 [info] Started local extension host with pid 16063.
+2026-05-18 22:10:11.303 [info] Started initializing default profile extensions in extensions installation folder. file:///home/patyo/.vscode-oss/extensions
+2026-05-18 22:10:11.474 [info] Completed initializing default profile extensions in extensions installation folder. file:///home/patyo/.vscode-oss/extensions
+2026-05-18 22:10:11.781 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-18 22:10:14.530 [info] [perf] Render performance baseline is 29ms
+2026-05-18 22:10:16.783 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-18 22:11:43.225 [info] Started local extension host with pid 22046.
+2026-05-18 22:11:43.785 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-18 22:11:45.947 [info] [perf] Render performance baseline is 28ms
+2026-05-18 22:11:48.787 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-18 22:11:53.522 [info] Started local extension host with pid 24898.
+2026-05-18 22:11:53.824 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-18 22:11:56.262 [info] [perf] Render performance baseline is 28ms
+2026-05-18 22:11:58.826 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-18 22:30:56.929 [error] Failed: Failed to fetch
+    at ctt.queryRawGalleryExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:51729)
+    at async ctt.queryGalleryExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:47175)
+    at async ctt.queryGalleryExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:48814)
+    at async s (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:45862)
+    at async ctt.query (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:46323)
+    at async z6.queryGallery (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3645:20551)
+    at async Promise.all (index 0)
+    at async Y5t.queryGallery (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3641:17308)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3641:5963
+2026-05-18 22:30:59.970 [error] Failed: Failed to fetch
+    at ctt.queryRawGalleryExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:51729)
+    at async ctt.queryGalleryExtensions (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:47175)
+    at async s (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:45862)
+    at async ctt.query (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:1825:46323)
+    at async z6.queryGallery (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3645:20551)
+    at async Promise.all (index 0)
+    at async Y5t.queryGallery (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3641:17308)
+    at async vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:3641:5963
+2026-05-18 22:31:40.859 [error] Extension 'openai.chatgpt CANNOT USE these API proposals 'chatSessionsProvider, languageModelProxy'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2026-05-18 22:34:12.905 [error] potential listener LEAK detected, popular: Error
+    at a.create (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:403:18436)
+    at XIe._event (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:2009)
+    at new ze (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:31379)
+    at Yse.doReadFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91428)
+    at Yse.readFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91364)
+    at async WWo (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:12707)
+    at async Pqe.loadResource (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:27664)
+2026-05-18 22:34:12.933 [error] potential listener LEAK detected, dominated: Error
+    at a.create (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:403:18436)
+    at XIe._event (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:2009)
+    at new ze (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:31379)
+    at Yse.doReadFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91428)
+    at Yse.readFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91364)
+    at async WWo (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:12707)
+    at async Pqe.loadResource (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:27664)
+2026-05-19 01:45:54.358 [error] lock() request could not be registered.: InvalidStateError: lock() request could not be registered.
+2026-05-19 01:45:55.973 [error] lock() request could not be registered.: InvalidStateError: lock() request could not be registered.

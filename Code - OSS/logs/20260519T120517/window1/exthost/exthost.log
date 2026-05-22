@@ -1,0 +1,11 @@
+2026-05-19 12:05:19.200 [info] Extension host with pid 2201 started
+2026-05-19 12:05:19.200 [info] Skipping acquiring lock for /home/patyo/.config/Code - OSS/User/workspaceStorage/15a66ec2fa9634bb1e70aac905b162ef.
+2026-05-19 12:05:19.366 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-19 12:05:19.399 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-19 12:05:19.506 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-05-19 12:05:19.514 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-05-19 12:05:19.570 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-19 12:05:19.636 [info] Eager extensions activated
+2026-05-19 12:05:19.666 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-19 12:05:19.670 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-19 12:05:19.689 [info] ExtensionService#_doActivateExtension openai.chatgpt, startup: false, activationEvent: 'onStartupFinished'

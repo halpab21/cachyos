@@ -1,0 +1,18 @@
+{"timestamp":31013,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"path_key":"clean","can_load":"false","loadfail_reason":"File doesn't exist.","glean_timestamp":"1779493850933"}}
+{"timestamp":31016,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"loadfail_reason":"N/A","path_key":"recovery","glean_timestamp":"1779493850936","can_load":"true"}}
+{"timestamp":31016,"category":"session_restore","name":"backup_can_be_loaded_session_file","extra":{"can_load":"true","path_key":"recovery","glean_timestamp":"1779493850936","loadfail_reason":"N/A"}}
+{"timestamp":31016,"category":"session_restore","name":"shutdown_success_session_startup","extra":{"shutdown_reason":"final-state-write-incomplete","glean_timestamp":"1779493850936","shutdown_ok":"true"}}
+{"timestamp":31258,"category":"webcompatreporting","name":"reason_dropdown","extra":{"setting":"required","glean_timestamp":"1779493851178"}}
+{"timestamp":31450,"category":"nimbus_events","name":"startup_database_consistency","extra":{"primary":"database","db_active_count":"31","total_db_count":"32","store_active_count":"30","total_store_count":"31","trigger":"startup","glean_timestamp":"1779493851370"}}
+{"timestamp":31481,"category":"jsonfile","name":"load_autofillprofiles","extra":{"value":"error_notfounderror","glean_timestamp":"1779493851401"}}
+{"timestamp":31506,"category":"doh","name":"state_rollback","extra":{"value":"null","glean_timestamp":"1779493851426"}}
+{"timestamp":31563,"category":"extensions.data","name":"sync_usage_quotas","extra":{"items_over_quota":"0","items_count":"22","addon_id":"sandvpn_@sandvpn.com","total_size_bytes":"10465","backend":"rust","glean_timestamp":"1779493851484"}}
+{"timestamp":31726,"category":"containers","name":"container_profile_loaded","extra":{"glean_timestamp":"1779493851646","containers":"4"}}
+{"timestamp":31744,"category":"upgrade_dialog","name":"trigger_reason","extra":{"value":"not-major","glean_timestamp":"1779493851664"}}
+{"timestamp":32091,"category":"normandy","name":"enroll_failed_nimbus_experiment","extra":{"glean_timestamp":"1779493852011","value":"relay-integration-into-firefox-release-for-all-fxa-users","reason":"feature-conflict"}}
+{"timestamp":32091,"category":"nimbus_events","name":"enroll_failed","extra":{"experiment":"relay-integration-into-firefox-release-for-all-fxa-users","reason":"feature-conflict","glean_timestamp":"1779493852011"}}
+{"timestamp":32177,"category":"normandy","name":"enroll_failed_nimbus_experiment","extra":{"value":"expand-vertical-tabs-callout-existing-profiles","reason":"feature-conflict","glean_timestamp":"1779493852097"}}
+{"timestamp":32177,"category":"nimbus_events","name":"enroll_failed","extra":{"experiment":"expand-vertical-tabs-callout-existing-profiles","reason":"feature-conflict","glean_timestamp":"1779493852097"}}
+{"timestamp":32219,"category":"nimbus_events","name":"is_ready","extra":{"glean_timestamp":"1779493852139"}}
+{"timestamp":36486,"category":"normandy","name":"expose_nimbus_experiment","extra":{"branchSlug":"rollout","value":"new-tab-151320260419192959-to-release-150-151","glean_timestamp":"1779493856406","featureId":"newtabTrainhopAddon"}}
+{"timestamp":36486,"category":"nimbus_events","name":"exposure","extra":{"experiment":"new-tab-151320260419192959-to-release-150-151","branch":"rollout","glean_timestamp":"1779493856406","feature_id":"newtabTrainhopAddon"}}

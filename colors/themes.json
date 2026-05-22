@@ -1,0 +1,58 @@
+{
+    "themes": [
+        {
+            "name": "nord",
+            "colors": {
+                "background": "#2e3440",
+                "foreground": "#d8dee9",
+
+                "surface": "#3b4252",
+                "surface_alt": "#434c5e",
+                "surface_hover": "#4c566a",
+
+                "primary": "#88c0d0",
+                "secondary": "#81a1c1",
+                "accent": "#b48ead",
+
+                "border": "#4c566a",
+                "border_active": "#88c0d0",
+                "border_inactive": "#3b4252",
+
+                "muted": "#4c566a",
+                "muted_foreground": "#e5e9f0",
+
+                "success": "#a3be8c",
+                "warning": "#ebcb8b",
+                "error": "#bf616a",
+                "info": "#8fbcbb"
+            }
+        },
+        {
+            "name": "catppuccin-mocha",
+            "colors": {
+                "background": "#1e1e2e",
+                "foreground": "#cdd6f4",
+
+                "surface": "#313244",
+                "surface_alt": "#45475a",
+                "surface_hover": "#585b70",
+
+                "primary": "#89b4fa",
+                "secondary": "#cba6f7",
+                "accent": "#f5c2e7",
+
+                "border": "#45475a",
+                "border_active": "#89b4fa",
+                "border_inactive": "#313244",
+
+                "muted": "#6c7086",
+                "muted_foreground": "#bac2de",
+
+                "success": "#a6e3a1",
+                "warning": "#f9e2af",
+                "error": "#f38ba8",
+                "info": "#89dceb"
+            }
+        }
+    ]
+}

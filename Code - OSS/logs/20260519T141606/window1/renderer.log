@@ -1,0 +1,23 @@
+2026-05-19 14:16:07.685 [info] Started local extension host with pid 2868.
+2026-05-19 14:16:08.030 [error] Extension 'openai.chatgpt CANNOT USE these API proposals 'chatSessionsProvider, languageModelProxy'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2026-05-19 14:16:08.629 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-19 14:16:10.488 [info] [perf] Render performance baseline is 29ms
+2026-05-19 14:16:13.630 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-19 14:23:53.365 [error] potential listener LEAK detected, popular: Error
+    at a.create (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:403:18436)
+    at XIe._event (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:2009)
+    at new ze (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:31379)
+    at Yse.doReadFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91428)
+    at Yse.readFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91364)
+    at async WWo (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:12707)
+    at async Pqe.loadResource (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:27664)
+2026-05-19 14:23:53.386 [error] potential listener LEAK detected, dominated: Error
+    at a.create (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:403:18436)
+    at XIe._event (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:2009)
+    at new ze (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:31379)
+    at Yse.doReadFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91428)
+    at Yse.readFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91364)
+    at async WWo (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:12707)
+    at async Pqe.loadResource (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:27664)
+2026-05-19 14:28:34.604 [error] [text file model] handleSaveError(151) - exit - resulted in a save error: Error: Unable to write file '/home/patyo/.config/hypr/conf/lookAndFeel.lua' (Error: File Modified Since) file:///home/patyo/.config/hypr/conf/lookAndFeel.lua
+2026-05-19 14:29:35.336 [error] [text file model] handleSaveError(151) - exit - resulted in a save error: Error: Unable to write file '/home/patyo/.config/hypr/conf/lookAndFeel.lua' (Error: File Modified Since) file:///home/patyo/.config/hypr/conf/lookAndFeel.lua

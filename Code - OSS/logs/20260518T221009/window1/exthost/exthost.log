@@ -1,0 +1,38 @@
+2026-05-18 22:10:11.871 [info] Extension host with pid 16063 started
+2026-05-18 22:10:11.986 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-18 22:10:12.015 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-18 22:10:12.056 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*', root cause: vscode.git
+2026-05-18 22:10:12.063 [info] ExtensionService#_doActivateExtension vscode.git, startup: true, activationEvent: '*'
+2026-05-18 22:10:12.115 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-18 22:10:12.178 [info] Eager extensions activated
+2026-05-18 22:10:12.288 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-18 22:10:12.290 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-18 22:11:42.385 [info] Extension host terminating: received terminate message from renderer
+2026-05-18 22:11:42.393 [info] Extension host with pid 16063 exiting with code 0
+2026-05-18 22:11:43.883 [info] Extension host with pid 22046 started
+2026-05-18 22:11:43.883 [info] Skipping acquiring lock for /home/patyo/.config/Code - OSS/User/workspaceStorage/3c62983c07aa3d82725c53d00435af00.
+2026-05-18 22:11:43.905 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-18 22:11:43.934 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-18 22:11:44.002 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-05-18 22:11:44.009 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-18 22:11:44.035 [info] Eager extensions activated
+2026-05-18 22:11:44.089 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-18 22:11:44.092 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-18 22:11:46.068 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-05-18 22:11:52.756 [info] Extension host terminating: received terminate message from renderer
+2026-05-18 22:11:52.764 [info] Extension host with pid 22046 exiting with code 0
+2026-05-18 22:11:54.156 [info] Extension host with pid 24898 started
+2026-05-18 22:11:54.156 [info] Skipping acquiring lock for /home/patyo/.config/Code - OSS/User/workspaceStorage/15a66ec2fa9634bb1e70aac905b162ef.
+2026-05-18 22:11:54.179 [info] ExtensionService#_doActivateExtension vscode.github-authentication, startup: false, activationEvent: 'onAuthenticationRequest:github'
+2026-05-18 22:11:54.211 [info] ExtensionService#_doActivateExtension vscode.emmet, startup: false, activationEvent: 'onLanguage'
+2026-05-18 22:11:54.255 [info] ExtensionService#_doActivateExtension vscode.git-base, startup: true, activationEvent: '*'
+2026-05-18 22:11:54.263 [info] ExtensionService#_doActivateExtension vscode.github, startup: true, activationEvent: '*'
+2026-05-18 22:11:54.290 [info] Eager extensions activated
+2026-05-18 22:11:54.291 [info] ExtensionService#_doActivateExtension vscode.debug-auto-launch, startup: false, activationEvent: 'onStartupFinished'
+2026-05-18 22:11:54.293 [info] ExtensionService#_doActivateExtension vscode.merge-conflict, startup: false, activationEvent: 'onStartupFinished'
+2026-05-18 22:11:55.919 [info] ExtensionService#_doActivateExtension vscode.git, startup: false, activationEvent: 'api', root cause: vscode.github
+2026-05-18 22:12:20.594 [info] ExtensionService#_doActivateExtension vscode.configuration-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-05-18 22:12:20.603 [info] ExtensionService#_doActivateExtension vscode.extension-editing, startup: false, activationEvent: 'onLanguage:json'
+2026-05-18 22:12:20.620 [info] ExtensionService#_doActivateExtension vscode.json-language-features, startup: false, activationEvent: 'onLanguage:json'
+2026-05-18 22:12:20.707 [info] ExtensionService#_doActivateExtension vscode.npm, startup: false, activationEvent: 'onLanguage:json'
+2026-05-18 22:31:41.141 [info] ExtensionService#_doActivateExtension openai.chatgpt, startup: false, activationEvent: 'onStartupFinished'

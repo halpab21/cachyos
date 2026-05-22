@@ -1,0 +1,18 @@
+local colors = dofile(os.getenv("HOME") .. "/.config/colors/generated/hypr/colors.lua")
+
+hl.config({
+    general = {
+        gaps_in = 2,
+        gaps_out = 5,
+
+        border_size = 3,
+
+        col = {
+            active_border = colors.border_active,
+            inactive_border = colors.border_inactive,
+        },
+    },
+    decoration = {
+        rounding = 5,
+    }
+})

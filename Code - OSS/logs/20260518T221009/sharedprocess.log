@@ -1,0 +1,6 @@
+2026-05-18 22:31:10.798 [info] Getting Manifest... openai.chatgpt
+2026-05-18 22:31:11.431 [info] Installing extension: openai.chatgpt {"isMachineScoped":false,"installPreReleaseVersion":false,"pinned":false,"profileLocation":{"$mid":1,"external":"vscode-userdata:/home/patyo/.vscode-oss/extensions/extensions.json","path":"/home/patyo/.vscode-oss/extensions/extensions.json","scheme":"vscode-userdata"},"isBuiltin":false,"isApplicationScoped":false,"productVersion":{"version":"1.119.0","date":"2026-05-05T11:23:50-07:00"}}
+2026-05-18 22:31:36.605 [info] Extension signature verification result for openai.chatgpt: Success. Executed: true. Duration: 945ms.
+2026-05-18 22:31:40.743 [info] Extracted extension to file:///home/patyo/.vscode-oss/extensions/openai.chatgpt-26.513.21555-linux-x64: openai.chatgpt
+2026-05-18 22:31:40.812 [info] Renamed to /home/patyo/.vscode-oss/extensions/openai.chatgpt-26.513.21555-linux-x64
+2026-05-18 22:31:40.831 [info] Extension installed successfully: openai.chatgpt vscode-userdata:/home/patyo/.vscode-oss/extensions/extensions.json

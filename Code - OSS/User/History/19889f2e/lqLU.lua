@@ -1,0 +1,11 @@
+hl.config({
+    general = {
+        gaps_in = 2,
+        gaps_out = 5,
+
+        border_size = 3,
+    },
+    decoration = {
+        rounding = 5,
+    }
+})

@@ -1,0 +1,21 @@
+2026-05-19 12:05:18.609 [info] Started local extension host with pid 2201.
+2026-05-19 12:05:18.970 [error] Extension 'openai.chatgpt CANNOT USE these API proposals 'chatSessionsProvider, languageModelProxy'. You MUST start in extension development mode or use the --enable-proposed-api command line flag
+2026-05-19 12:05:19.574 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-19 12:05:21.374 [info] [perf] Render performance baseline is 29ms
+2026-05-19 12:05:24.576 [info] [AccountPolicyGate] apply: state=inactive, reason=undefined, isRestricted=false
+2026-05-19 12:49:54.428 [error] potential listener LEAK detected, popular: Error
+    at a.create (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:403:18436)
+    at XIe._event (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:2009)
+    at new ze (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:31379)
+    at Yse.doReadFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91428)
+    at Yse.readFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91364)
+    at async WWo (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:12707)
+    at async Pqe.loadResource (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:27664)
+2026-05-19 12:49:54.456 [error] potential listener LEAK detected, dominated: Error
+    at a.create (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:403:18436)
+    at XIe._event (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:2009)
+    at new ze (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:405:31379)
+    at Yse.doReadFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91428)
+    at Yse.readFileStream (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:4925:91364)
+    at async WWo (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:12707)
+    at async Pqe.loadResource (vscode-file://vscode-app/usr/lib/code/out/vs/workbench/workbench.desktop.main.js:5225:27664)

@@ -1,0 +1,6 @@
+2026/05/19-12:05:17.409 83a Reusing MANIFEST /home/patyo/.config/Code - OSS/Local Storage/leveldb/MANIFEST-000001
+2026/05/19-12:05:17.414 83a Recovering log #6
+2026/05/19-12:05:17.414 83a Reusing old log /home/patyo/.config/Code - OSS/Local Storage/leveldb/000006.log 
+2026/05/19-12:50:55.398 839 Level-0 table #10: started
+2026/05/19-12:50:55.408 839 Level-0 table #10: 58038 bytes OK
+2026/05/19-12:50:55.413 839 Delete type=0 #6
